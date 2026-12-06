@@ -62,7 +62,7 @@ exist, as CodeBrix.Audio.Android's diagnostics app does).
     dotnet build samples/FlacDiagnostics/FlacDiagnostics.csproj -c Release
 
 One APK carries both ABIs:
-    samples/FlacDiagnostics/bin/Release/net10.0-android36.1/
+    samples/FlacDiagnostics/bin/Release/net11.0-android37.1/
         com.codebrix.audio.flacwriter.diagnostics-Signed.apk
 
     adb -s <serial> install -r <that apk>
